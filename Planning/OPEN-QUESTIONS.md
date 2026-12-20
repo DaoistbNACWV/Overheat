@@ -2,14 +2,16 @@
 
 These questions are intentionally unresolved. Do not silently answer them in prose or manuscript chapters.
 
-## Protagonist
+## Protagonist — Kelvin Reese
 
-- [ ] Exact age (within established 35–39 range).
-- [ ] Name, appearance, nationality, and original-world background.
-- [ ] Specific martial arts disciplines and length/type of experience.
-- [ ] Why he stopped practicing professionally or competitively, if applicable.
-- [ ] Family, relationships, and circumstances before transportation.
+- [ ] Appearance and nationality.
+- [ ] Family and relationships in his original world.
+- [ ] Exact MMA record, competitive titles, and length of training.
+- [ ] Whether he coached or taught martial arts.
+- [ ] Exact corporate job, employer, and career progression.
+- [ ] Lasting medical effects of the broken left leg after the accident; condition at transportation.
 - [ ] How and why he arrives in Orario.
+- [ ] His initial financial situation and knowledge of Orario.
 
 ## Overheat mechanics
 
