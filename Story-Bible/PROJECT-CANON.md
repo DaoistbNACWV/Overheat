@@ -4,7 +4,7 @@
 
 ## Premise
 
-A man aged 35–39 from another world is transported to Orario, the Dungeon city. He becomes a member of Hestia Familia. He is a former martial artist: tired, pragmatic, and experienced. His Falna awakens a natural ability called **Overheat**.
+Kelvin Reese, a 36-year-old man from another world, is transported to Orario, the Dungeon city. He becomes a member of Hestia Familia. He is a former martial artist and corporate office worker: tired, pragmatic, and experienced. His Falna awakens a natural ability called **Overheat**.
 
 ## Continuity boundaries
 
@@ -15,14 +15,24 @@ A man aged 35–39 from another world is transported to Orario, the Dungeon city
 - This series has its own repository, canon, manuscript, and continuity ledger.
 - Do not import plot events, character versions, abilities, or cosmology from the author's other projects unless explicitly requested.
 
-## Protagonist: established facts
+## Protagonist: Kelvin Reese
 
-- Age range: 35–39. Exact age is undecided.
-- Previous life: former martial artist. Specific disciplines and career history are undecided.
+- Name: Kelvin Reese.
+- Age: 36.
+- Height: 6 feet 7 inches (approximately 201 cm).
+- Previous occupation: corporate office worker.
+- Education: high school graduate.
+- Martial expertise: Muay Thai, Karate, Kickboxing, and Powerlifting.
 - Personality: tired, pragmatic, experienced.
 - Destination: Orario.
 - Familia: Hestia Familia.
 - Ability: Overheat, a natural ability awakened through Falna.
+
+### Previous-life history
+
+Kelvin pursued a professional MMA career. At age 20, a car accident broke his left leg and ended his professional MMA career. His educational attainment—high school graduation—limited the opportunities available to him as he sought another direction in life. A company heard about his tragedy and compassionately accepted him as an employee. He subsequently worked in a corporate office role.
+
+The lasting medical condition of his left leg, his exact MMA record, and the details of his employer are not yet established.
 
 ## Overheat: established core
 
